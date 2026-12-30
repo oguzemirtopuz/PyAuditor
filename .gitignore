@@ -19,3 +19,10 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+# Gizli ve yerel yapay zeka dosyalari
+GEMINI.md
+gemini.md
+.env
+.env.*
+!.env.example
